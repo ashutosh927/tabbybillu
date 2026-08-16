@@ -1,0 +1,2308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Earn as a Cat Creator | Tabby Billu</title>
+<meta name="description" content="Learn how to become a cat creator, work with pet brands and earn from your cat page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+<style>
+
+/* =========================================================
+GLOBAL VARIABLES + BASE STYLES
+========================================================= */
+/*
+===============================================================================
+01. GLOBAL VARIABLES & BASE STYLES
+===============================================================================
+*/
+:root {
+    --blue: #2878e8;
+    --blue-dark: #1255b8;
+    --blue-light: #eaf3ff;
+    --blue-soft: #f5f9ff;
+    --navy: #10254a;
+    --text: #172033;
+    --muted: #667085;
+    --white: #fff;
+    --border: #dce8f8;
+    --green: #20a464;
+    --red: #e34d59;
+    --shadow: 0 18px 50px rgba(26,82,150,.10);
+    --radius: 22px;
+}* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "DM Sans",sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: min(1120px,calc(100% - 40px));
+    margin: auto;
+}
+
+section {
+    padding: 90px 0;
+}
+
+h1,h2,h3 {
+    color: var(--navy);
+}
+
+h2 {
+    font-size: clamp(34px,4vw,52px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin-bottom: 18px;
+}
+
+.section-label {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.section-intro {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+/* =========================================================
+GLOBAL CTA BUTTONS
+========================================================= */
+/*
+===============================================================================
+02. BUTTONS / CALL-TO-ACTION SYSTEM
+===============================================================================
+All registration buttons use this shared style so the website stays visually
+consistent. Change the button design here instead of editing every CTA.
+===============================================================================
+*/
+.btn {
+    position: relative;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 15px 25px;
+    border: 2px solid transparent;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    color: #fff;
+    background: linear-gradient(var(--blue),var(--blue)) padding-box,linear-gradient(90deg,#ff4d6d,#ff9f1c,#ffe66d,#2ec4b6,#3a86ff,#8338ec,#ff4d6d) border-box;
+    background-size: 100% 100%,300% 100%;
+    animation: rainbowBorder 5s linear infinite;
+    box-shadow: 0 10px 25px rgba(40,120,232,.25);
+    transition: transform .25s ease;
+}
+
+.btn::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: -5px;
+    border-radius: inherit;
+    background: linear-gradient(90deg,#ff4d6d,#ff9f1c,#ffe66d,#2ec4b6,#3a86ff,#8338ec,#ff4d6d);
+    background-size: 300% 100%;
+    animation: rainbowGlow 5s linear infinite;
+    filter: blur(7px);
+    opacity: .45;
+}
+
+@keyframes rainbowBorder{0% {
+    background-position: 0 0,0 50%;
+}50% {
+    background-position: 0 0,100% 50%;
+}100% {
+    background-position: 0 0,0 50%;
+}}
+
+@keyframes rainbowGlow{0% {
+    background-position: 0 50%;
+}50% {
+    background-position: 100% 50%;
+}100% {
+    background-position: 0 50%;
+}}
+
+.btn:hover {
+    transform: translateY(-3px) scale(1.01);
+    box-shadow: 0 15px 35px rgba(40,120,232,.32);
+}
+
+.btn-large {
+    padding: 18px 30px;
+    font-size: 15px;
+}
+
+.center-btn {
+    text-align: center;
+    margin-top: 38px;
+}
+
+/* =========================================================
+HERO
+========================================================= */
+/*
+===============================================================================
+03. HERO / ABOVE THE FOLD
+===============================================================================
+Main headline, creator positioning, proof points and primary CTA.
+===============================================================================
+*/
+.hero {
+    background: radial-gradient(circle at 80% 25%,#e7f1ff 0,transparent 28%),linear-gradient(180deg,#fff 0%,#f7fbff 100%);
+    padding-bottom: 80px;
+}
+
+nav {
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: "Playfair Display",serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+.nav-links {
+    display: flex;
+    gap: 28px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #465269;
+}
+
+.nav-cta {
+    padding: 11px 17px;
+    font-size: 12px;
+}
+
+.hero-grid {
+    min-height: 650px;
+    display: grid;
+    grid-template-columns: .95fr 1.05fr;
+    align-items: center;
+    gap: 50px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: var(--blue-light);
+    color: var(--blue-dark);
+    border: 1px solid #cfe1fb;
+    padding: 7px 13px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(46px,6vw,78px);
+    line-height: .98;
+    letter-spacing: -3px;
+    color: var(--navy);
+    margin-bottom: 25px;
+}
+
+h1 span {
+    color: var(--blue);
+}
+
+.hero-copy {
+    max-width: 550px;
+    font-size: 18px;
+    color: #526078;
+    margin-bottom: 20px;
+}
+
+.hero-note {
+    display: flex;
+    gap: 22px;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #69758a;
+}
+
+.hero-note span {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+
+.hero-photo {
+    position: relative;
+}
+
+.hero-image {
+    height: 540px;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 35px;
+    box-shadow: var(--shadow);
+    background: #dfeeff;
+}
+
+.proof-float {
+    position: absolute;
+    right: -25px;
+    background: #fff;
+    border: 1px solid var(--border);
+    padding: 15px 20px;
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    min-width: 145px;
+}
+
+.proof-float strong {
+    display: block;
+    color: var(--blue-dark);
+    font-size: 20px;
+}
+
+.proof-float small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.proof-1 {
+    top: 80px;
+}
+
+.proof-2 {
+    top: 220px;
+}
+
+.proof-3 {
+    top: 360px;
+}
+
+/* =========================================================
+EXPECTATIONS + JOURNEY
+========================================================= */
+/*
+===============================================================================
+04. EXPECTATIONS + CREATOR JOURNEY
+===============================================================================
+Sets realistic expectations before introducing Ashutosh's journey.
+===============================================================================
+*/
+.reality {
+    background: var(--blue-soft);
+}
+
+.reality-grid {
+    display: grid;
+    grid-template-columns: .8fr 1.2fr;
+    gap: 60px;
+    align-items: start;
+}
+
+.handwritten {
+    font-family: "Playfair Display",serif;
+    font-style: italic;
+    color: var(--blue);
+    font-size: 24px;
+}
+
+.expectation-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.expect-card {
+    padding: 25px;
+    border-radius: var(--radius);
+    background: #fff;
+    border: 1px solid var(--border);
+}
+
+.expect-card.bad {
+    border-top: 4px solid var(--red);
+}
+
+.expect-card.good {
+    border-top: 4px solid var(--green);
+}
+
+.expect-card h3 {
+    margin-bottom: 15px;
+}
+
+.expect-card ul {
+    list-style: none;
+    color: #5e697b;
+    font-size: 14px;
+}
+
+.expect-card li {
+    margin: 9px 0;
+}
+
+.bad li::before {
+    content: "×";
+    color: var(--red);
+    font-weight: 900;
+    margin-right: 8px;
+}
+
+.good li::before {
+    content: "✓";
+    color: var(--green);
+    font-weight: 900;
+    margin-right: 8px;
+}
+
+.quote {
+    text-align: center;
+    margin-top: 35px;
+    font-family: "Playfair Display",serif;
+    font-size: 25px;
+    font-style: italic;
+    color: var(--navy);
+}
+
+.journey {
+    margin-top: 75px;
+}
+
+.journey-line {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 12px;
+    margin: 40px 0;
+}
+
+.journey-step {
+    position: relative;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+.journey-step::before {
+    content: "";
+    position: absolute;
+    top: 15px;
+    left: 50%;
+    width: 100%;
+    height: 2px;
+    background: #c9dcf5;
+    z-index: 0;
+}
+
+.journey-step:last-child::before {
+    display: none;
+}
+
+.journey-dot {
+    position: relative;
+    z-index: 1;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--blue);
+    color: #fff;
+    display: grid;
+    place-items: center;
+    margin: auto auto 12px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.journey-step strong {
+    display: block;
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.journey-step small {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* =========================================================
+SOCIAL PROOF
+========================================================= */
+/*
+===============================================================================
+05. SOCIAL PROOF
+===============================================================================
+Screenshots and evidence from the actual creator journey.
+===============================================================================
+*/
+.proof-section {
+    background: var(--navy);
+    color: #fff;
+}
+
+.proof-section h2 {
+    color: #fff;
+}
+
+.proof-section .section-label {
+    color: #8dbdff;
+}
+
+.proof-section .section-intro {
+    color: #b9c7dd;
+}
+
+.proof-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 16px;
+    margin-top: 45px;
+}
+
+.proof-card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 15px;
+}
+
+.proof-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 9px;
+    background: #e8edf5;
+}
+
+.proof-caption {
+    color: var(--navy);
+    text-align: center;
+    padding: 9px 3px 3px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =========================================================
+WHAT YOU WILL LEARN
+========================================================= */
+/*
+===============================================================================
+06. WHAT YOU'LL LEARN
+===============================================================================
+Quick overview of the six major webinar topics.
+===============================================================================
+*/
+.learn-section {
+    background: var(--blue-soft);
+}
+
+.learn-heading {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto;
+}
+
+.learn-heading p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.learn-horizontal {
+    display: grid;
+    grid-template-columns: repeat(6,1fr);
+    gap: 14px;
+    margin-top: 48px;
+}
+
+.learn-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 22px 18px;
+    min-height: 215px;
+    transition: .25s ease;
+}
+
+.learn-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.learn-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.learn-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--blue);
+    color: #fff;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.learn-meta span {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.learn-card h3 {
+    color: var(--navy);
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.learn-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+/* =========================================================
+CONTENT STRATEGY
+========================================================= */
+/*
+===============================================================================
+07. CONTENT STRATEGY
+===============================================================================
+The five content pillars: Educate, Entertain, Review, Story and Opinion.
+===============================================================================
+*/
+.content-section {
+    background: #fff;
+}
+
+.content-heading {
+    text-align: center;
+    max-width: 780px;
+    margin: auto;
+}
+
+.content-heading h2 {
+    font-size: clamp(38px,5vw,62px);
+}
+
+.content-heading h2 span {
+    color: var(--blue);
+}
+
+.content-heading p {
+    margin: 20px auto;
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 650px;
+}
+
+.content-cards {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.content-card {
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    transition: .25s;
+}
+
+.content-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.content-card-image {
+    height: 190px;
+    background: var(--blue-light);
+    overflow: hidden;
+}
+
+.content-card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content-card-body {
+    padding: 20px;
+}
+
+.content-card h3 {
+    margin-bottom: 10px;
+}
+
+.content-card ul {
+    list-style: none;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.content-card li {
+    margin: 6px 0;
+}
+
+.content-card li::before {
+    content: "✓";
+    color: var(--blue);
+    margin-right: 7px;
+    font-weight: 800;
+}
+
+.content-bottom-text {
+    text-align: center;
+    max-width: 650px;
+    margin: 35px auto 0;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+/* =========================================================
+BONUSES
+========================================================= */
+/*
+===============================================================================
+08. BONUS RESOURCES
+===============================================================================
+Visual presentation of the creator resources included with the webinar.
+===============================================================================
+*/
+.bonus-section {
+    background: var(--blue-soft);
+}
+
+.bonus-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: auto;
+}
+
+.bonus-heading p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.bonus-horizontal {
+    width: min(940px, 100%);
+    margin: 48px auto 0;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.bonus-image-card {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 0 8px 30px rgba(30,80,130,.07);
+    transition: .25s ease;
+}
+
+.bonus-image-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow);
+}
+
+.bonus-image-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 13px;
+    background: var(--blue-light);
+}
+
+.bonus-image-card h3 {
+    font-size: 15px;
+    padding: 14px 8px 4px;
+}
+
+.bonus-image-card p {
+    color: var(--muted);
+    font-size: 12px;
+    padding: 0 8px 12px;
+}
+
+/* =========================================================
+PREMIUM SALES SECTIONS
+========================================================= */
+/*
+===============================================================================
+09. SALES / CONVERSION SECTIONS
+===============================================================================
+Includes:
+- Is This Webinar For You?
+- About Ashutosh
+- How to Earn as a Cat Creator
+- FAQ
+===============================================================================
+*/
+.premium-sections {
+    background: #fff;
+}
+
+.premium-row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 90px;
+    padding: 100px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: center;
+}
+
+.audience-row {
+    position: relative;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    padding: 85px max(20px, calc((100vw - 1120px) / 2));
+    background:
+        radial-gradient(circle at 8% 20%, rgba(70, 145, 255, .18), transparent 30%),
+        linear-gradient(135deg, #10254a 0%, #071a38 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, .10);
+}
+
+.audience-row .premium-heading {
+    padding-top: 0;
+}
+
+.premium-heading h2 {
+    font-size: clamp(48px,5vw,72px);
+    line-height: .98;
+    letter-spacing: -3px;
+    margin-bottom: 25px;
+}
+
+.premium-heading h2 span {
+    color: var(--blue);
+}
+
+.premium-heading>p {
+    color: var(--muted);
+    font-size: 16px;
+    max-width: 430px;
+    line-height: 1.7;
+}
+
+.premium-points {
+    display: flex;
+    flex-direction: column;
+}
+
+.premium-point {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 18px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.premium-point:first-child {
+    padding-top: 0;
+}
+
+.premium-point:last-child {
+    border-bottom: none;
+}
+
+.point-check {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--blue-light);
+    color: var(--blue);
+    display: grid;
+    place-items: center;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.premium-point strong {
+    display: block;
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 3px;
+}
+
+.premium-point p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.45;
+    max-width: 520px;
+}
+
+.premium-cta {
+    text-align: center;
+    padding: 35px 0;
+}
+
+.premium-cta .btn {
+    min-width: 240px;
+}
+
+.about-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+}
+
+.premium-image {
+    height: 520px;
+    overflow: hidden;
+    border-radius: 28px;
+    background: var(--blue-light);
+}
+
+.premium-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-copy p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 560px;
+}
+
+.about-copy strong {
+    color: var(--navy);
+}
+
+.about-stats {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid var(--border);
+}
+
+.about-stats strong {
+    display: block;
+    color: var(--blue);
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.about-stats span {
+    display: block;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* =========================================================
+HOW TO EARN SECTION
+========================================================= */
+/*
+===============================================================================
+10. HOW TO EARN AS A CAT CREATOR
+===============================================================================
+Blue left panel + white checklist panel.
+The compact bonus callout intentionally does not list individual bonuses.
+===============================================================================
+*/
+.earn-section {
+    margin-top: 80px;
+    padding: 0;
+    border-radius: 34px;
+    background: #fff;
+    display: grid;
+    grid-template-columns: .78fr 1.22fr;
+    gap: 0;
+    box-shadow: 0 28px 70px rgba(40,120,232,.18);
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #dce8f8;
+}
+
+.earn-left {
+    align-self: stretch;
+    position: relative;
+    z-index: 1;
+    padding: 72px;
+    background: radial-gradient(circle at 10% 15%,rgba(255,255,255,.12),transparent 28%),linear-gradient(145deg,#2878e8 0%,#1764ce 100%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.earn-left .section-label {
+    color: #cfe3ff;
+}
+
+.earn-left h2 {
+    color: #fff;
+    font-size: clamp(48px,5vw,72px);
+    line-height: .96;
+    letter-spacing: -3px;
+    margin-bottom: 24px;
+}
+
+.earn-left h2 span {
+    color: #d9ebff;
+}
+
+.earn-subtext {
+    color: #dceaff;
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 410px;
+    margin-bottom: 30px;
+}
+
+.earn-right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
+    z-index: 1;
+    padding: 48px 55px 48px 48px;
+    background: #fff;
+}
+
+.earn-point {
+    display: grid;
+    grid-template-columns: 42px 1fr;
+    gap: 14px;
+    padding: 15px 18px;
+    border-radius: 15px;
+    min-height: 60px;
+    align-items: center;
+    background: #fff;
+    border: 1px solid #dce8f8;
+    box-shadow: 0 7px 20px rgba(31,83,143,.07);
+    transition: transform .25s ease,background .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+
+.earn-point:nth-child(odd) {
+    background: #f5f9ff;
+    border-color: #d6e5f7;
+}
+
+.earn-point:hover {
+    transform: translateX(7px);
+    background: #eaf3ff;
+    border-color: #bdd5f2;
+    box-shadow: 0 12px 30px rgba(31,83,143,.12);
+}
+
+.earn-number {
+    width: 31px;
+    height: 31px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #eaf3ff;
+    font-size: 14px;
+    font-weight: 900;
+    color: var(--blue);
+    box-shadow: 0 4px 12px rgba(40,120,232,.10);
+}
+
+.earn-point h3 {
+    color: var(--navy);
+    font-size: 15px;
+    margin: 0;
+    letter-spacing: -.1px;
+}
+
+.earn-bonus-heading {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    width: max-content;
+    max-width: 100%;
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 900;
+    letter-spacing: .7px;
+    padding: 10px 15px;
+    margin-top: 8px;
+    border-radius: 999px;
+    background: linear-gradient(135deg,#fff8e8,#fff);
+    border: 1px solid #f2dfb1;
+    box-shadow: 0 7px 18px rgba(150,110,30,.08);
+    text-transform: uppercase;
+}
+
+.earn-bonus-heading::before {
+    content: "🎁";
+    font-size: 17px;
+    line-height: 1;
+}
+
+.final-premium-cta {
+    padding: 55px 0 80px;
+}
+
+/* =========================================================
+FAQ
+========================================================= */
+/*
+===============================================================================
+11. FAQ
+===============================================================================
+Important: the recording option is intentionally mentioned ONLY inside FAQ.
+===============================================================================
+*/
+.faq {
+    padding-top: 70px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.faq h2 {
+    margin-bottom: 25px;
+}
+
+details {
+    border-bottom: 1px solid var(--border);
+    padding: 20px 0;
+}
+
+summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+details p {
+    padding-top: 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================================================
+FOOTER
+========================================================= */
+/*
+===============================================================================
+12. FOOTER / FINAL CTA / SOCIAL LINKS
+===============================================================================
+===============================================================================
+*/
+footer {
+    background: var(--navy);
+    color: #fff;
+    text-align: center;
+    padding: 85px 20px 35px;
+}
+
+.footer-logo {
+    font-family: "Playfair Display",serif;
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+footer h2 {
+    color: #fff;
+    max-width: 760px;
+    margin: 0 auto 18px;
+    font-size: clamp(34px,4vw,52px);
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+}
+
+.footer-subtitle {
+    color: #b9c8dc;
+    margin-bottom: 28px;
+    font-size: 14px;
+}
+
+.footer-btn {
+    margin-bottom: 55px;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto 55px;
+}
+
+.footer-socials a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    min-width: 250px;
+    padding: 14px 18px;
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 14px;
+    background: rgba(255,255,255,.05);
+    color: #dce8f8;
+    font-size: 12px;
+    transition: .25s ease;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-4px);
+    background: rgba(255,255,255,.10);
+    border-color: rgba(255,255,255,.35);
+}
+
+.footer-socials strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+.social-icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255,255,255,.10);
+    color: #fff;
+}
+
+.social-icon svg {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.instagram-icon svg circle:last-child {
+    fill: currentColor;
+    stroke: none;
+}
+
+.youtube-icon svg polygon {
+    fill: currentColor;
+    stroke: none;
+}
+
+.footer-divider {
+    width: min(900px,100%);
+    height: 1px;
+    background: rgba(255,255,255,.12);
+    margin: 0 auto 25px;
+}
+
+.footer-bottom {
+    max-width: 900px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #7f91aa;
+    font-size: 11px;
+}
+
+.mobile-cta {
+    display: none;
+}
+
+/* =========================================================
+RESPONSIVE BREAKPOINTS
+========================================================= */
+
+/* ---------------------------------------------------------------------------
+   DARK AUDIENCE-FIT SECTION
+   Creates stronger visual separation in the lower sales section.
+   --------------------------------------------------------------------------- */
+.audience-row {
+    position: relative;
+
+    padding-top: 85px;
+    padding-bottom: 85px;
+    background:
+        radial-gradient(circle at 8% 20%, rgba(70, 145, 255, .18), transparent 30%),
+        linear-gradient(135deg, #10254a 0%, #071a38 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, .10);
+}
+
+.audience-row .premium-heading h2 {
+    color: #fff;
+}
+
+.audience-row .premium-heading h2 span {
+    color: #9bc7ff;
+}
+
+.audience-row .section-label {
+    color: #9bc7ff;
+}
+
+.audience-row .premium-point {
+    border-bottom-color: rgba(255, 255, 255, .14);
+}
+
+.audience-row .premium-point strong {
+    color: #fff;
+}
+
+.audience-row .premium-point p {
+    color: #b9c8dc;
+}
+
+.audience-row .point-check {
+    background: rgba(255, 255, 255, .10);
+    color: #8fc1ff;
+    border: 1px solid rgba(255, 255, 255, .16);
+}
+
+/* Keep the CTA separator underneath the dark block clean. */
+.audience-row + .premium-cta {
+    background: #f5f9ff;
+    margin-left: calc((1120px - 100vw) / 2);
+    margin-right: calc((1120px - 100vw) / 2);
+    padding-left: max(20px, calc((100vw - 1120px) / 2));
+    padding-right: max(20px, calc((100vw - 1120px) / 2));
+}
+
+
+/* ---------------------------------------------------------------------------
+   AUDIENCE SECTION HEADING POSITION
+   Keep the heading anchored at the top so it reads like a strong section
+   introduction before the checklist begins.
+   --------------------------------------------------------------------------- */
+.audience-row {
+    align-items: start;
+}
+
+.audience-row .premium-heading {
+    align-self: start;
+    padding-top: 0;
+}
+
+/*
+===============================================================================
+13. RESPONSIVE DESIGN
+===============================================================================
+Tablet / smaller desktop adjustments.
+===============================================================================
+*/
+@media(max-width:1000px) {.learn-horizontal {
+    grid-template-columns: repeat(3,1fr);
+}
+
+.content-cards {
+    grid-template-columns: repeat(3,1fr);
+}
+
+.bonus-horizontal {
+    grid-template-columns: repeat(3,1fr);
+}
+}
+
+@media(max-width:900px) {.nav-links {
+    display: none;
+}
+
+.hero-grid,.reality-grid {
+    grid-template-columns: 1fr;
+}
+
+.hero {
+    padding-bottom: 50px;
+}
+
+.hero-grid {
+    padding-top: 35px;
+}
+
+.hero-photo {
+    max-width: 600px;
+    margin: auto;
+}
+
+.proof-grid {
+    grid-template-columns: repeat(2,1fr);
+}
+
+.journey-line {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
+.journey-step {
+    display: grid;
+    grid-template-columns: 45px 1fr;
+    text-align: left;
+    align-items: center;
+}
+
+.journey-dot {
+    margin: 0;
+}
+
+.journey-step::before {
+    left: 15px;
+    top: 48px;
+    width: 2px;
+    height: 50px;
+}
+
+.content-cards {
+    grid-template-columns: repeat(2,1fr);
+}
+
+.bonus-horizontal {
+    grid-template-columns: repeat(2,1fr);
+}
+
+.premium-row {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 70px 0;
+}
+
+.about-row {
+    grid-template-columns: 1fr;
+    gap: 45px;
+}
+
+.premium-image {
+    height: 450px;
+}
+
+.earn-section {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
+.earn-left {
+    padding: 50px 40px;
+}
+
+.earn-right {
+    padding: 40px;
+}
+}
+
+
+@media(max-width:600px) {
+    .audience-row {
+        width: 100vw;
+        margin-left: -14px;
+        margin-right: -14px;
+        padding: 55px 24px;
+    }
+
+    .audience-row + .premium-cta {
+        margin-left: -14px;
+        margin-right: -14px;
+        padding: 25px 14px;
+    }
+}
+
+/*
+-------------------------------------------------------------------------------
+13B. MOBILE
+-------------------------------------------------------------------------------
+*/
+@media(max-width:600px) {.container {
+    width: calc(100% - 28px);
+}
+
+nav {
+    height: 65px;
+}
+
+.nav-cta {
+    display: none;
+}
+
+section {
+    padding: 65px 0;
+}
+
+h1 {
+    font-size: 52px;
+    letter-spacing: -2px;
+}
+
+h2 {
+    font-size: 38px;
+}
+
+.hero-grid {
+    gap: 35px;
+}
+
+.hero-copy {
+    font-size: 16px;
+}
+
+.hero-image {
+    height: 440px;
+}
+
+.proof-float {
+    right: -5px;
+    padding: 10px 14px;
+    min-width: 120px;
+}
+
+.proof-float strong {
+    font-size: 16px;
+}
+
+.proof-1 {
+    top: 50px;
+}
+
+.proof-2 {
+    top: 180px;
+}
+
+.proof-3 {
+    top: 310px;
+}
+
+.hero-note {
+    flex-wrap: wrap;
+    gap: 10px 15px;
+}
+
+.expectation-cards {
+    grid-template-columns: 1fr;
+}
+
+.proof-grid {
+    grid-template-columns: 1fr;
+}
+
+.learn-horizontal {
+    grid-template-columns: 1fr;
+}
+
+.learn-card {
+    min-height: auto;
+}
+
+.content-cards {
+    grid-template-columns: 1fr;
+}
+
+.content-card-image {
+    height: 260px;
+}
+
+.bonus-horizontal {
+    grid-template-columns: 1fr;
+}
+
+.bonus-image-card img {
+    height: 260px;
+}
+
+.premium-row {
+    padding: 60px 0;
+    gap: 35px;
+}
+
+.premium-heading h2 {
+    font-size: 44px;
+    letter-spacing: -2px;
+}
+
+.premium-point {
+    grid-template-columns: 38px 1fr;
+    gap: 14px;
+    padding: 17px 0;
+}
+
+.premium-point strong {
+    font-size: 15px;
+}
+
+.premium-point p {
+    font-size: 12px;
+}
+
+.premium-image {
+    height: 360px;
+    border-radius: 22px;
+}
+
+.about-stats {
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.earn-section {
+    margin-top: 45px;
+    padding: 0;
+    border-radius: 24px;
+    gap: 0;
+}
+
+.earn-left {
+    padding: 40px 24px;
+}
+
+.earn-left h2 {
+    font-size: 48px;
+    letter-spacing: -2px;
+}
+
+.earn-subtext {
+    font-size: 14px;
+}
+
+.earn-right {
+    padding: 30px 20px;
+}
+
+.earn-point {
+    grid-template-columns: 35px 1fr;
+    gap: 10px;
+    padding: 14px 15px;
+    min-height: auto;
+}
+
+.earn-point h3 {
+    font-size: 14px;
+}
+
+.earn-bonus-heading {
+    padding-top: 10px;
+}
+
+.premium-cta {
+    padding: 25px 0;
+}
+
+.premium-cta .btn {
+    width: 100%;
+}
+
+.final-premium-cta {
+    padding: 35px 0 60px;
+}
+
+.footer-socials {
+    flex-direction: column;
+    max-width: 360px;
+}
+
+.footer-socials a {
+    width: 100%;
+    min-width: 0;
+}
+
+.footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 8px;
+}
+
+footer {
+    padding: 70px 20px 30px;
+}
+
+.mobile-cta {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 10px 14px;
+    background: rgba(255,255,255,.95);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--border);
+    z-index: 100;
+}
+
+.mobile-cta .btn {
+    width: 100%;
+}
+}
+
+</style>
+
+</head>
+<body>
+    
+<!-- =========================================================
+    HERO / ABOVE THE FOLD
+    Main promise, proof points and primary registration CTA
+    ========================================================= -->
+    
+<header class="hero">
+        <div class="container">
+            <nav>
+                <a href="#" class="logo">Tabby Billu 🐾</a>
+                <div class="nav-links">
+                    <a href="#about">About Me</a>
+                    <a href="#learn">What You'll Learn</a>
+                    <a href="#content">Content</a>
+                    <a href="#bonuses">Bonuses</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+                <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn nav-cta">RESERVE MY SEAT — ₹149</a>
+            </nav>
+            <div class="hero-grid">
+                <div>
+                    <div class="eyebrow">🐾 LIVE WEBINAR · 60 MINUTES · BEGINNER FRIENDLY</div>
+                    <h1>How to Earn as a <span>Cat Creator</span>
+                </h1>
+                <p class="hero-copy">Turn your love for cats into content, brand collaborations and a side income.</p>
+                <p class="hero-copy" style="font-size:15px;">I'll show you my actual journey, what worked, how I earned ₹50,000+ through pet brands, and how you can start building your own creator journey.</p>
+                <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn btn-large">🐾 RESERVE MY SEAT — ₹149</a>
+                <div class="hero-note">
+                    <span>🔴 Live Session</span>
+                    <span>◷ 60 Minutes</span>
+                    <span>✓ Beginner Friendly</span>
+                </div>
+            </div>
+            <div class="hero-photo">
+                <img src="images/hero-billu.png" alt="Ashutosh with Tabby Billu" class="hero-image">
+                <div class="proof-float proof-1">
+                    <strong>₹50K+</strong>
+                    <small>Brand earnings</small>
+                </div>
+                <div class="proof-float proof-2">
+                    <strong>Multiple</strong>
+                    <small>Pet brands</small>
+                </div>
+                <div class="proof-float proof-3">
+                    <strong>Retainers</strong>
+                    <small>Recurring collaborations</small>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- =========================================================
+EXPECTATIONS + CREATOR JOURNEY
+Sets realistic expectations and tells Ashutosh's story
+========================================================= -->
+
+<section class="reality">
+    <div class="container">
+        <div class="reality-grid">
+            <div>
+                <div class="handwritten">Before we talk about money...</div>
+                <h2>Let's get one thing straight.</h2>
+                <p class="section-intro">I don't want you joining this webinar with unrealistic expectations.</p>
+            </div>
+            <div class="expectation-cards">
+                <div class="expect-card bad">
+                    <h3>❌ This is NOT</h3>
+                    <ul>
+                        <li>A get-rich-quick scheme</li>
+                        <li>A promise to quit your 9–5</li>
+                        <li>₹1 lakh in 30 days</li>
+                        <li>A shortcut to fame</li>
+                        <li>A guarantee of brand deals</li>
+                    </ul>
+                </div>
+                <div class="expect-card good">
+                    <h3>✓ This IS</h3>
+                    <ul>
+                        <li>My actual creator journey</li>
+                        <li>What actually worked for me</li>
+                        <li>How brands started noticing me</li>
+                        <li>How you can start</li>
+                        <li>A realistic side-income opportunity</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="quote">"A cat page can make money.<br>But money cannot be the only reason you start one."</div>
+        <div class="journey">
+            <div class="section-label">MY JOURNEY SO FAR</div>
+            <h2>It wasn't an overnight success.</h2>
+            <div class="journey-line">
+                <div class="journey-step">
+                    <div class="journey-dot">01</div>
+                    <div>
+                        <strong>2022</strong>
+                        <small>Started Creating Content</small>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="journey-dot">02</div>
+                    <div>
+                        <strong>2022–25</strong>
+                        <small>Tried Different Pages & Learned What Works</small>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="journey-dot">03</div>
+                    <div>
+                        <strong>JAN 2026</strong>
+                        <small>Started Tabby Billu 🐾</small>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="journey-dot">04</div>
+                    <div>
+                        <strong>Started Getting Brand Collaborations</strong>
+                        <small>Built the Page & Started Working With Brands</small>
+                    </div>
+                </div>
+                <div class="journey-step">
+                    <div class="journey-dot">05</div>
+                    <div>
+                        <strong>Today (2026)</strong>
+                        <small>₹50K+ Earned · Recurring Brand Deals</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 YES, I'M IN — ₹149</a>
+        </div>
+    </div>
+</section>
+<!-- =========================================================
+SOCIAL PROOF
+Analytics, brand conversations, payment proof and emails
+========================================================= -->
+
+<section class="proof-section">
+    <div class="container">
+        <div class="section-label">THE PROOF IS REAL</div>
+        <h2>I've earned & grown step by step.</h2>
+        <p class="section-intro">These aren't hypothetical screenshots. These are examples from my actual creator journey.</p>
+        <div class="proof-grid">
+            <div class="proof-card">
+                <img src="images/analytics.png" alt="Instagram analytics">
+                <div class="proof-caption">Instagram Analytics</div>
+            </div>
+            <div class="proof-card">
+                <img src="images/brand-dm.png" alt="Brand conversation">
+                <div class="proof-caption">Brand Conversation</div>
+            </div>
+            <div class="proof-card">
+                <img src="images/payment-proof.png" alt="Payment proof">
+                <div class="proof-caption">Payment Proof</div>
+            </div>
+            <div class="proof-card">
+                <img src="images/brand-email.png" alt="Brand email">
+                <div class="proof-caption">Brand Collaboration</div>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 SEE HOW I DID IT — ₹149</a>
+        </div>
+    </div>
+</section>
+<!-- =========================================================
+WHAT YOU'LL LEARN
+Six key areas covered in the 60-minute webinar
+========================================================= -->
+
+<section class="learn-section" id="learn">
+    <div class="container">
+        <div class="learn-heading">
+            <div class="section-label">INSIDE THE WEBINAR</div>
+            <h2>In 60 minutes, I'll show you...</h2>
+            <p>No complicated Instagram course. Just my actual journey, what worked, what didn't, and what I'd do if I started today.</p>
+        </div>
+        <div class="learn-horizontal">
+            <div class="learn-card">
+                <div class="learn-meta">
+                    <div class="learn-icon">🧭</div>
+                    <span>01</span>
+                </div>
+                <h3>My Journey</h3>
+                <p>From struggling with content to earning through brand collaborations.</p>
+            </div>
+            <div class="learn-card">
+                <div class="learn-meta">
+                    <div class="learn-icon">₹</div>
+                    <span>02</span>
+                </div>
+                <h3>The Money</h3>
+                <p>The different ways cat creators can actually make money from their page.</p>
+            </div>
+            <div class="learn-card">
+                <div class="learn-meta">
+                    <div class="learn-icon">🤝</div>
+                    <span>03</span>
+                </div>
+                <h3>Brand Deals</h3>
+                <p>How I landed collaborations and what brands actually look for.</p>
+            </div>
+            <div class="learn-card">
+                <div class="learn-meta">
+                    <div class="learn-icon">🎥</div>
+                    <span>04</span>
+                </div>
+                <h3>Content</h3>
+                <p>The types of content that can get brands interested in your page.</p>
+            </div>
+            <div class="learn-card">
+                <div class="learn-meta">
+                    <div class="learn-icon">⚠️</div>
+                    <span>05</span>
+                </div>
+                <h3>Mistakes</h3>
+                <p>Things I got wrong so you don't have to repeat them.</p>
+            </div>
+            <div class="learn-card">
+                <div class="learn-meta">
+                    <div class="learn-icon">🗺️</div>
+                    <span>06</span>
+                </div>
+                <h3>Your Roadmap</h3>
+                <p>What I'd do if I had to start a cat creator page from zero today.</p>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 SAVE MY SEAT — ₹149</a>
+        </div>
+    </div>
+</section>
+<!-- =========================================================
+CONTENT STRATEGY
+Educate, Entertain, Review, Story and Opinion
+========================================================= -->
+
+<section class="content-section" id="content">
+    <div class="container">
+        <div class="content-heading">
+            <div class="section-label">CONTENT STRATEGY</div>
+            <h2>Your cat being cute <span>isn't a content strategy.</span>
+        </h2>
+        <p>If you want brands to notice you, your page needs to give people a reason to follow you — not just a reason to double-tap.</p>
+    </div>
+    <div class="content-cards">
+        <div class="content-card">
+            <div class="content-card-image">
+                <img src="images/educate.png" alt="Educational cat content">
+            </div>
+            <div class="content-card-body">
+                <h3>Educate</h3>
+                <ul>
+                    <li>Cat food</li>
+                    <li>Health</li>
+                    <li>Behaviour</li>
+                    <li>Mistakes</li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-card">
+            <div class="content-card-image">
+                <img src="images/entertain.png" alt="Funny cat content">
+            </div>
+            <div class="content-card-body">
+                <h3>Entertain</h3>
+                <ul>
+                    <li>POVs</li>
+                    <li>Cat logic</li>
+                    <li>Relatable moments</li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-card">
+            <div class="content-card-image">
+                <img src="images/review.png" alt="Cat product review">
+            </div>
+            <div class="content-card-body">
+                <h3>Review</h3>
+                <ul>
+                    <li>Food</li>
+                    <li>Toys</li>
+                    <li>Products</li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-card">
+            <div class="content-card-image">
+                <img src="images/story.png" alt="Cat story content">
+            </div>
+            <div class="content-card-body">
+                <h3>Story</h3>
+                <ul>
+                    <li>Cat's journey</li>
+                    <li>Your experiences</li>
+                    <li>Rescue stories</li>
+                </ul>
+            </div>
+        </div>
+        <div class="content-card">
+            <div class="content-card-image">
+                <img src="images/opinion.png" alt="Cat opinion content">
+            </div>
+            <div class="content-card-body">
+                <h3>Opinion</h3>
+                <ul>
+                    <li>Hot takes</li>
+                    <li>Myths</li>
+                    <li>Things cat parents get wrong</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <p class="content-bottom-text">I'll show you the formats I use to turn these topics into content brands actually want to be associated with.</p>
+    <div class="center-btn">
+        <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 SHOW ME THE FORMATS — ₹149</a>
+    </div>
+</div>
+</section>
+<!-- =========================================================
+BONUSES
+Visual bonus cards and creator resources
+========================================================= -->
+
+<section class="bonus-section" id="bonuses">
+    <div class="container">
+        <div class="bonus-heading">
+            <div class="section-label">YOUR CREATOR TOOLKIT</div>
+            <h2>You'll also get these bonuses.</h2>
+            <p>Resources you can actually use after the webinar instead of starting from a blank page.</p>
+        </div>
+        <div class="bonus-horizontal">
+            <div class="bonus-image-card">
+                <img src="images/bonus-brand-dm.png" alt="Brand DM Templates">
+                <h3>Brand DM Templates</h3>
+                <p>Ready-to-use templates for approaching brands.</p>
+            </div>
+            <div class="bonus-image-card">
+                <img src="images/bonus-100-ideas.png" alt="100 Cat Content Ideas">
+                <h3>100 Cat Content Ideas</h3>
+                <p>Never run out of things to post again.</p>
+            </div>
+            <div class="bonus-image-card">
+                <img src="images/bonus-viral-formats.png" alt="Viral Content Formats">
+                <h3>Viral Content Formats</h3>
+                <p>Repeatable formats for cat creators.</p>
+            </div>
+            <div class="bonus-image-card">
+                <img src="images/bonus-collaboration-checklist.png" alt="Brand Collaboration Checklist">
+                <h3>Collaboration Checklist</h3>
+                <p>What to check before accepting a deal.</p>
+            </div>
+        </div>
+        <div class="center-btn">
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn btn-large">🐾 GET THE WEBINAR + BONUSES — ₹149</a>
+        </div>
+    </div>
+</section>
+<!-- =========================================================
+PREMIUM SALES SECTIONS
+Audience fit, About Ashutosh, earning checklist and FAQ
+========================================================= -->
+
+<section class="premium-sections">
+    <div class="container">
+        <div class="premium-row audience-row">
+            <div class="premium-heading">
+                <div class="section-label">IS THIS WEBINAR FOR YOU?</div>
+                <h2>This webinar is <span>for you</span> if...</h2>
+            </div>
+            <div class="premium-points">
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You already have a cat page</strong>
+                        <p>You want to turn your page into something more than just a collection of cute cat videos.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You want to work with pet brands</strong>
+                        <p>You'd love to get products, paid collaborations or long-term partnerships with brands.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You want to earn from your page</strong>
+                        <p>Even if it initially starts as a small side income alongside your job, college or business.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You don't know what to post</strong>
+                        <p>You have a cat, but struggle to consistently come up with content people actually want to watch.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You don't know how to approach brands</strong>
+                        <p>You see other creators getting collaborations and have no idea what to DM, pitch or charge.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You have a small following</strong>
+                        <p>You think you need 10K, 50K or 100K followers before brands will take you seriously.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You want to become a better cat parent too</strong>
+                        <p>You genuinely care about cats and want to learn, educate others and build a useful community.</p>
+                    </div>
+                </div>
+                <div class="premium-point">
+                    <span class="point-check">✓</span>
+                    <div>
+                        <strong>You want to turn your hobby into something</strong>
+                        <p>Not necessarily a full-time career. Just something meaningful that can also pay you back.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="premium-cta">
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 RESERVE MY SEAT — ₹149</a>
+        </div>
+        <div class="premium-row about-row" id="about">
+            <div class="premium-image">
+                <img src="images/about-billu.png" alt="Ashutosh with Billu">
+            </div>
+            <div class="premium-heading about-copy">
+                <div class="section-label">ABOUT ME</div>
+                <h2>Hey, I'm <span>Ashutosh.</span>
+            </h2>
+            <p>I've been creating content since 2022.<br>
+                <br>I've tried multiple pages, made plenty of mistakes and eventually got the opportunity to learn from a successful freelancer.<br>
+                <br>When I adopted Billu, I realised I had something I genuinely cared about. I was constantly explaining cat food, behaviour and pet parenting to my friends, relatives and family.<br>
+                <br>So I thought... <strong>why not build a page around it?</strong>
+                <br>
+                <br>That became <strong>Tabby Billu.</strong> And today I've earned <strong>₹50K+ through brand collaborations</strong> and now work with pet brands on recurring collaborations.</p>
+                <div class="about-stats">
+                    <div>
+                        <strong>₹50K+</strong>
+                        <span>Earned from brands</span>
+                    </div>
+                    <div>
+                        <strong>2022</strong>
+                        <span>Started creating</span>
+                    </div>
+                    <div>
+                        <strong>🔁</strong>
+                        <span>Recurring collaborations</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="premium-cta">
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 I WANT TO START — ₹149</a>
+        </div>
+        <!-- ---------------------------------------------------------
+        HOW TO EARN AS A CAT CREATOR
+        Main webinar checklist + compact bonus callout
+        --------------------------------------------------------- -->
+        <div class="earn-section">
+            <div class="earn-left">
+                <div class="section-label">WHAT WE'LL COVER</div>
+                <h2>How to Earn as a <span>Cat Creator</span>
+            </h2>
+            <p class="earn-subtext">Your page doesn't need to become a full-time business overnight. Start with one income stream, learn what works and build from there.</p>
+            <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn btn-large">🐾 RESERVE MY SEAT — ₹149</a>
+        </div>
+        <div class="earn-right">
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>My Creator Journey</h3>
+                </div>
+            </div>
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>Getting Brands to Notice Your Page</h3>
+                </div>
+            </div>
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>Content That Attracts Brands</h3>
+                </div>
+            </div>
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>Approaching & Pitching Brands</h3>
+                </div>
+            </div>
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>Landing Your First Collaboration</h3>
+                </div>
+            </div>
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>Turning Content Into Income</h3>
+                </div>
+            </div>
+            <div class="earn-point">
+                <div class="earn-number">✓</div>
+                <div>
+                    <h3>Your Creator Roadmap</h3>
+                </div>
+            </div>
+            <div class="earn-bonus-heading">PLUS A LOT OF BONUSES</div>
+        </div>
+    </div>
+    <div class="premium-cta final-premium-cta">
+        <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn btn-large">🐾 YES — SHOW ME HOW TO START <span>₹149</span>
+    </a>
+</div>
+<!-- ---------------------------------------------------------
+FAQ
+The recording option is intentionally mentioned ONLY here.
+--------------------------------------------------------- -->
+<div class="faq" id="faq">
+    <div class="section-label">FAQ</div>
+    <h2>Questions you might have.</h2>
+    <details>
+        <summary>Can I join if I don't have a cat?</summary>
+        <p>Absolutely! This webinar is for pet parents who want to become creators — whether you have a cat, dog, bird, rabbit, or any other pet. My own journey with Billu is simply the case study I'll use throughout the webinar.</p>
+    </details>
+    <details>
+        <summary>I have a very small following. Is this for me?</summary>
+        <p>Yes. You don't need thousands of followers to start. I'll show you how I built opportunities with a small page and what brands actually look for.</p>
+    </details>
+    <details>
+        <summary>Do I need to be an experienced content creator?</summary>
+        <p>Not at all. Whether you're starting from zero or already posting but struggling to grow or monetize, this webinar is designed to give you a clear starting point.</p>
+    </details>
+    <details>
+        <summary>Do I need expensive equipment?</summary>
+        <p>No. You can start with your phone. The focus is on your content, positioning and strategy — not expensive cameras or equipment.</p>
+    </details>
+    <details>
+        <summary>Do I need to show my face on camera?</summary>
+        <p>Yes. If you want to build a personal brand around your pet, being comfortable showing up on camera can be a huge advantage. I'll share how I approach content as a creator, but you don't need to be a professional presenter.</p>
+    </details>
+    <details>
+        <summary>Will you teach me how to get brand collaborations?</summary>
+        <p>Yes. We'll cover how to make your page more attractive to brands, what content helps, how to approach brands and how to start conversations.</p>
+    </details>
+    <details>
+        <summary>Will you guarantee that I'll make money?</summary>
+        <p>No. This isn't a get-rich-quick scheme, and I don't believe money should be the only reason to create. I'll show you what worked for me and give you a roadmap, but your results depend on your content, consistency and execution.</p>
+    </details>
+    <details>
+        <summary>Is this only for Instagram?</summary>
+        <p>The examples will primarily be from Instagram, but the underlying principles can be applied to other platforms where you build an audience around your pet.</p>
+    </details>
+    <details>
+        <summary>What if I can't attend the live webinar?</summary>
+        <p>The standard ticket is ₹149 for the live webinar. If you know you can't attend live, you can choose the ₹249 recording option instead. The recording will be delivered to you after the webinar.</p>
+    </details>
+    <details>
+        <summary>What do I get for ₹149?</summary>
+        <p>You get the complete 60-minute live webinar, live Q&amp;A, and all the promised resources and bonuses.</p>
+    </details>
+</div>
+</div>
+</section>
+<!-- =========================================================
+FOOTER / FINAL CTA / SOCIALS
+========================================================= -->
+
+<footer>
+    <div class="footer-logo">Tabby Billu 🐾</div>
+    <h2>Your cat already has the star power.<br>Maybe it's time you built the page around it.</h2>
+    <p class="footer-subtitle">How to Earn as a Cat Creator · Live · 60 Minutes · ₹149</p>
+    <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn btn-large footer-btn">🐾 RESERVE MY SEAT — ₹149</a>
+    <div class="footer-socials">
+        <a href="https://instagram.com/tabbybillu" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon instagram-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="5">
+                    </rect>
+                    <circle cx="12" cy="12" r="4">
+                    </circle>
+                    <circle cx="17.5" cy="6.5" r="1">
+                    </circle>
+                </svg>
+            </span>
+            <span>Instagram</span>
+            <strong>@tabbybillu</strong>
+        </a>
+        <a href="https://youtube.com/@TabbyBillu" target="_blank" rel="noopener noreferrer">
+            <span class="social-icon youtube-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="2.5" y="5" width="19" height="14" rx="4">
+                    </rect>
+                    <polygon points="10,8.5 16,12 10,15.5">
+                    </polygon>
+                </svg>
+            </span>
+            <span>YouTube</span>
+            <strong>@TabbyBillu</strong>
+        </a>
+        <a href="mailto:contact@tabbybillu.in">
+            <span class="social-icon email-icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <rect x="3" y="5" width="18" height="14" rx="2">
+                    </rect>
+                    <polyline points="4,7 12,13 20,7">
+                    </polyline>
+                </svg>
+            </span>
+            <span>Email</span>
+            <strong>contact@tabbybillu.in</strong>
+        </a>
+    </div>
+    <div class="footer-divider">
+    </div>
+    <div class="footer-bottom">
+        <span>© 2026 Tabby Billu. All rights reserved.</span>
+        <span>Made with 🐾 for cat parents.</span>
+    </div>
+</footer>
+<div class="mobile-cta">
+    <a href="https://forms.gle/a6jpC8R9CExkHHJN9" class="btn">🐾 RESERVE MY SEAT — ₹149</a>
+</div>
+</body>
+</html>
